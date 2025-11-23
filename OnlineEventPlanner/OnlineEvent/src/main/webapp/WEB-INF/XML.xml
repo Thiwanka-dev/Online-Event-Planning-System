@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+	
+	<!-- Vehan -->
+     <servlet>    
+     	<servlet-name>InsertEventServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.InsertEventServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>InsertEventServlet</servlet-name>
+     	<url-pattern>/InsertEventServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>GetAllEventsServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.GetAllEventsServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>GetAllEventsServlet</servlet-name>
+     	<url-pattern>/GetAllEventsServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>updateEventDetailsServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.updateEventDetailsServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>updateEventDetailsServlet</servlet-name>
+     	<url-pattern>/updateEventDetailsServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>DeleteEventServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.DeleteEventServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>DeleteEventServlet</servlet-name>
+     	<url-pattern>/DeleteEventServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>EventDashboardServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.EventDashboardServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>EventDashboardServlet</servlet-name>
+     	<url-pattern>/EventDashboardServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>LoginServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.LoginServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>LoginServlet</servlet-name>
+     	<url-pattern>/LoginServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>RegisterServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.RegisterServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>RegisterServlet</servlet-name>
+     	<url-pattern>/RegisterServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>AddManagersServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.AddManagersServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>AddManagersServlet</servlet-name>
+     	<url-pattern>/AddManagersServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>AdminDashboardServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.AdminDashboardServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>AdminDashboardServlet</servlet-name>
+     	<url-pattern>/AdminDashboardServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <!--Thiwa-->
+      <servlet>    
+     	<servlet-name>DeleteVenueServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.DeleteVenueServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>DeleteVenueServlet</servlet-name>
+     	<url-pattern>/DeleteVenueServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>GetAllVenuesServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.GetAllVenuesServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>GetAllVenuesServlet</servlet-name>
+     	<url-pattern>/GetAllVenuesServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>InsertVenueServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.InsertVenueServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>InsertVenueServlet</servlet-name>
+     	<url-pattern>/InsertVenueServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>UpdateVenueServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.UpdateVenueServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>UpdateVenueServlet</servlet-name>
+     	<url-pattern>/UpdateVenueServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <!--Sura-->
+     
+     <servlet>    
+     	<servlet-name>GuestUpdateServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.GuestUpdateServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>GuestUpdateServlet</servlet-name>
+     	<url-pattern>/GuestUpdateServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>GuestinsertServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.GuestinsertServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>GuestinsertServlet</servlet-name>
+     	<url-pattern>/GuestinsertServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>GuestGetAllServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.GuestGetAllServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>GuestGetAllServlet</servlet-name>
+     	<url-pattern>/GuestGetAllServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>GuestDeleteServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.GuestDeleteServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>GuestDeleteServlet</servlet-name>
+     	<url-pattern>/GuestDeleteServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <!--Wethmini-->
+     
+     <servlet>    
+     	<servlet-name>vendorListServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.vendorListServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>vendorListServlet</servlet-name>
+     	<url-pattern>/vendorListServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>updateVendorServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.updateVendorServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>updateVendorServlet</servlet-name>
+     	<url-pattern>/updateVendorServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>deleteVendorServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.deleteVendorServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>deleteVendorServlet</servlet-name>
+     	<url-pattern>/deleteVendorServlet</url-pattern>     	
+     </servlet-mapping>
+     
+     <servlet>    
+     	<servlet-name>addVendorServlet</servlet-name>
+     	<servlet-class>OnlineEventPackage.addVendorServlet</servlet-class>     	
+     </servlet>
+     
+     <servlet-mapping>     
+     	<servlet-name>addVendorServlet</servlet-name>
+     	<url-pattern>/addVendorServlet</url-pattern>     	
+     </servlet-mapping>
+</web-app>
